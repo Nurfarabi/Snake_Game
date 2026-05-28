@@ -1,0 +1,7 @@
+colorWHITE  = (240, 240, 240)
+colorGRAY   = (120, 120, 120)
+colorBLACK  = (20, 20, 30)
+colorRED    = (255, 80, 80)
+colorGREEN  = (80, 255, 120)
+colorBLUE   = (80, 160, 255)
+colorYELLOW = (255, 220, 100)
